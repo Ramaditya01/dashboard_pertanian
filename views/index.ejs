@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Pertanian</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2 {
+            text-align: center;
+        }
+
+        /* ===== TABEL ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        table th, table td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: center;
+        }
+        table th {
+            background-color: #f2f2f2;
+        }
+
+        /* ===== GRID GRAFIK ===== */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+        .chart-box {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .chart-title {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Dashboard Produksi Padi Jawa Barat</h2>
+
+<!-- ================= TABEL DATA ================= -->
+<h3>Data Produksi Padi Jawa Barat</h3>
+
+<table id="tabel-produksi" border="1" cellpadding="8" cellspacing="0">
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Wilayah</th>
+            <th>Tahun</th>
+            <th>Luas Panen (Ha)</th>
+            <th>Produksi (Ton)</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<hr>
+
+
+<!-- ================= GRAFIK ================= -->
+<div class="grid">
+    <div class="chart-box">
+        <div class="chart-title">Produksi Padi per Wilayah</div>
+        <div id="chart1"></div>
+    </div>
+    <div class="chart-box">
+        <div class="chart-title">Tren Produksi per Tahun</div>
+        <div id="chart2"></div>
+    </div>
+    <div class="chart-box">
+        <div class="chart-title">Persentase Produksi per Wilayah</div>
+        <div id="chart3"></div>
+    </div>
+    <div class="chart-box">
+        <div class="chart-title">Luas Panen per Wilayah</div>
+        <div id="chart4"></div>
+    </div>
+    <div class="chart-box">
+        <div class="chart-title">Hubungan Luas Panen & Produksi</div>
+        <div id="chart5"></div>
+    </div>
+    <div class="chart-box">
+        <div class="chart-title">Produksi Akumulatif per Tahun</div>
+        <div id="chart6"></div>
+    </div>
+</div>
+
+<script src="/js/chart.js"></script>
+</body>
+</html>
